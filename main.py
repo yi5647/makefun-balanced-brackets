@@ -49,7 +49,7 @@ def main() -> None:
     for name in ("output.txt", "entry.txt", "result.txt"):
         with open(os.path.join("/output", name), "w", encoding="utf-8") as fh:
             fh.write(body)
-    print(f"wrote {len(verdicts)} verdicts")
+    print(f"wrote {len(verdicts)} verdicts to /output/output.txt")
 
 
 if __name__ == "__main__":
